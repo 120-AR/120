@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Door</title>
+
+<style>
+body{
+background:black;
+color:white;
+text-align:center;
+font-family:Arial;
+}
+
+#secret{
+display:none;
+margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>The Door</h1>
+
+<img id="door" src="door.png" width="300">
+
+<br><br>
+
+<input id="key" placeholder="Enter key">
+<button onclick="checkKey()">Enter</button>
+
+<div id="secret">
+<h2>The door opened</h2>
+<img src="secret.png" width="400">
+</div>
+
+<script>
+function checkKey(){
+
+let key = document.getElementById("key").value;
+
+if(key === "ARG2026"){
+document.getElementById("door").src = "door_open.png";
+document.getElementById("secret").style.display = "block";
+}else{
+alert("Wrong key");
+}
+
+}
+</script>
+
+</body>
+</html>
